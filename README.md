@@ -8,6 +8,8 @@
 
 Banzen Pro monitors your Mac and keeps it in shape: health score, temperatures, battery and charge limit, cleanup, app uninstaller, large files and duplicates, with a customizable monitor in the menu bar.
 
+Want something simpler? [Banzen Lite](https://github.com/enguerran39/banzen-lite) keeps the essentials: cleanup, uninstaller, battery and a small menu bar item.
+
 It needs a Mac with Apple silicon (M1 or later) and macOS 14 or later. It is available in 34 languages.
 
 ### Install
@@ -30,6 +32,8 @@ After that, Banzen Pro offers each new version when you open it. One click insta
 ## Français
 
 Banzen Pro surveille ton Mac et l'entretient : score de santé, températures, batterie et limite de charge, nettoyage, désinstallation d'apps, gros fichiers et doublons, avec un moniteur réglable dans la barre des menus.
+
+Tu veux plus simple ? [Banzen Lite](https://github.com/enguerran39/banzen-lite) garde l'essentiel : nettoyage, désinstallation, batterie et une petite barre des menus.
 
 Il faut un Mac avec une puce Apple (M1 ou plus récent) et macOS 14 ou plus récent. Banzen Pro existe en 34 langues.
 
