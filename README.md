@@ -52,6 +52,6 @@ Ensuite, Banzen te propose chaque nouvelle version à l'ouverture. Un clic suffi
 
 ---
 
-© 2026 enguerran39. All rights reserved. Banzen is free for personal use. Selling, redistributing, or modifying it requires written permission from enguerran39.
+© 2026 Enguerran C. All rights reserved. Banzen is free for personal use. Selling, redistributing, or modifying it requires written permission from Enguerran C. Banzen comes with no warranty: everyone is responsible for how they use it.
 
-© 2026 enguerran39. Tous droits réservés. Banzen est gratuit pour un usage personnel. Le vendre, le redistribuer ou le modifier demande l'accord écrit d'enguerran39.
+© 2026 Enguerran C. Tous droits réservés. Banzen est gratuit pour un usage personnel. Le vendre, le redistribuer ou le modifier demande l'accord écrit d'Enguerran C. Banzen est fourni sans garantie : chacun est responsable de l'usage qu'il en fait.
