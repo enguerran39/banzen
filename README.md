@@ -17,7 +17,7 @@ It needs a Mac with Apple silicon (M1 or later) and macOS 14 or later. It is ava
 3. Open Banzen from Applications. The first time, macOS shows a warning, because the app is not notarized by Apple. Close the warning without moving Banzen to the Trash.
 4. Open System Settings › Privacy & Security, scroll down, click **Open Anyway** and enter your Mac password. You only need to do this once.
 
-After that, Banzen updates itself.
+After that, Banzen offers each new version when you open it. One click installs it.
 
 ### Which file should I download?
 
@@ -40,7 +40,7 @@ Il faut un Mac avec une puce Apple (M1 ou plus récent) et macOS 14 ou plus réc
 3. Ouvre Banzen depuis Applications. La première fois, macOS affiche un avertissement, car l'app n'est pas notariée par Apple. Ferme-le sans mettre Banzen à la corbeille.
 4. Ouvre Réglages Système › Confidentialité et sécurité, descends, clique sur **Ouvrir quand même** et saisis le mot de passe de ton Mac. C'est à faire une seule fois.
 
-Ensuite, Banzen se met à jour tout seul.
+Ensuite, Banzen te propose chaque nouvelle version à l'ouverture. Un clic suffit pour l'installer.
 
 ### Quel fichier télécharger ?
 
@@ -49,3 +49,9 @@ Ensuite, Banzen se met à jour tout seul.
 | **Banzen-Installer.dmg** | **L'app. C'est le seul dont tu as besoin.** |
 | Banzen.zip, banzen-maj.json | Banzen s'en sert pour se mettre à jour. Tu peux les ignorer. |
 | Source code (zip, tar.gz) | GitHub les ajoute à chaque version. Ils ne contiennent pas l'app. |
+
+---
+
+© 2026 enguerran39. All rights reserved. Banzen is free for personal use. Selling, redistributing, or modifying it requires written permission from enguerran39.
+
+© 2026 enguerran39. Tous droits réservés. Banzen est gratuit pour un usage personnel. Le vendre, le redistribuer ou le modifier demande l'accord écrit d'enguerran39.
