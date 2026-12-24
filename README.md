@@ -1,16 +1,51 @@
 # Banzen
 
-Banzen entretient et surveille ton Mac : santé, nettoyage, batterie, températures et performances.
-Pour Mac Apple Silicon, macOS 14 ou plus récent, en 34 langues.
+**[Download Banzen for Mac](https://github.com/enguerran39/banzen/releases/latest/download/Banzen.dmg)** · **[Télécharger Banzen pour Mac](https://github.com/enguerran39/banzen/releases/latest/download/Banzen.dmg)**
 
-## Installer
+[English](#english) · [Français](#français)
 
-1. Télécharge **Banzen.dmg** depuis la [dernière version](https://github.com/enguerran39/banzen/releases/latest).
-2. Ouvre-le et glisse Banzen dans le dossier Applications.
-3. Au premier lancement, macOS bloque l'app, car elle n'est pas notariée par Apple. Ouvre Réglages Système › Confidentialité et sécurité, puis clique sur « Ouvrir quand même ».
+## English
 
-Ensuite, Banzen se met à jour tout seul. Il vérifie la signature de chaque nouvelle version avant de l'installer.
+Banzen monitors your Mac and keeps it in shape: health score, temperatures, battery and charge limit, cleanup, app uninstaller, large files and duplicates, with a customizable monitor in the menu bar.
 
----
+It needs a Mac with Apple silicon (M1 or later) and macOS 14 or later. It is available in 34 languages.
 
-**English.** Banzen keeps your Mac in shape: health, cleanup, battery, temperatures and performance. For Apple Silicon Macs, macOS 14 or later, in 34 languages. Download **Banzen.dmg** from the [latest release](https://github.com/enguerran39/banzen/releases/latest) and drag Banzen to Applications. The first time, allow it in System Settings › Privacy & Security › Open Anyway. After that, Banzen updates itself and checks each update's signature before installing it.
+### Install
+
+1. Download **[Banzen.dmg](https://github.com/enguerran39/banzen/releases/latest/download/Banzen.dmg)** and open it.
+2. Drag Banzen into the Applications folder.
+3. Open Banzen from Applications. The first time, macOS shows a warning, because the app is not notarized by Apple. Close the warning without moving Banzen to the Trash.
+4. Open System Settings › Privacy & Security, scroll down, click **Open Anyway** and enter your Mac password. You only need to do this once.
+
+After that, Banzen updates itself.
+
+### Which file should I download?
+
+| File | What it is for |
+| --- | --- |
+| **Banzen.dmg** | **The app. This is the only one you need.** |
+| Banzen.zip, banzen-maj.json | Banzen uses them to update itself. You can ignore them. |
+| Source code (zip, tar.gz) | GitHub adds them to every release. They do not contain the app. |
+
+## Français
+
+Banzen surveille ton Mac et l'entretient : score de santé, températures, batterie et limite de charge, nettoyage, désinstallation d'apps, gros fichiers et doublons, avec un moniteur réglable dans la barre des menus.
+
+Il faut un Mac avec une puce Apple (M1 ou plus récent) et macOS 14 ou plus récent. Banzen existe en 34 langues.
+
+### Installer
+
+1. Télécharge **[Banzen.dmg](https://github.com/enguerran39/banzen/releases/latest/download/Banzen.dmg)** et ouvre-le.
+2. Glisse Banzen dans le dossier Applications.
+3. Ouvre Banzen depuis Applications. La première fois, macOS affiche un avertissement, car l'app n'est pas notariée par Apple. Ferme-le sans mettre Banzen à la corbeille.
+4. Ouvre Réglages Système › Confidentialité et sécurité, descends, clique sur **Ouvrir quand même** et saisis le mot de passe de ton Mac. C'est à faire une seule fois.
+
+Ensuite, Banzen se met à jour tout seul.
+
+### Quel fichier télécharger ?
+
+| Fichier | À quoi il sert |
+| --- | --- |
+| **Banzen.dmg** | **L'app. C'est le seul dont tu as besoin.** |
+| Banzen.zip, banzen-maj.json | Banzen s'en sert pour se mettre à jour. Tu peux les ignorer. |
+| Source code (zip, tar.gz) | GitHub les ajoute à chaque version. Ils ne contiennent pas l'app. |
