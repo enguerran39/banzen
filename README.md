@@ -1,6 +1,6 @@
 # Banzen
 
-**[Download Banzen for Mac](https://github.com/enguerran39/banzen/releases/latest/download/Banzen.dmg)** · **[Télécharger Banzen pour Mac](https://github.com/enguerran39/banzen/releases/latest/download/Banzen.dmg)**
+**[Download Banzen for Mac](https://github.com/enguerran39/banzen/releases/latest/download/Banzen-Installer.dmg)** · **[Télécharger Banzen pour Mac](https://github.com/enguerran39/banzen/releases/latest/download/Banzen-Installer.dmg)**
 
 [English](#english) · [Français](#français)
 
@@ -12,7 +12,7 @@ It needs a Mac with Apple silicon (M1 or later) and macOS 14 or later. It is ava
 
 ### Install
 
-1. Download **[Banzen.dmg](https://github.com/enguerran39/banzen/releases/latest/download/Banzen.dmg)** and open it.
+1. Download **[Banzen-Installer.dmg](https://github.com/enguerran39/banzen/releases/latest/download/Banzen-Installer.dmg)** and open it.
 2. Drag Banzen into the Applications folder.
 3. Open Banzen from Applications. The first time, macOS shows a warning, because the app is not notarized by Apple. Close the warning without moving Banzen to the Trash.
 4. Open System Settings › Privacy & Security, scroll down, click **Open Anyway** and enter your Mac password. You only need to do this once.
@@ -23,7 +23,7 @@ After that, Banzen updates itself.
 
 | File | What it is for |
 | --- | --- |
-| **Banzen.dmg** | **The app. This is the only one you need.** |
+| **Banzen-Installer.dmg** | **The app. This is the only one you need.** |
 | Banzen.zip, banzen-maj.json | Banzen uses them to update itself. You can ignore them. |
 | Source code (zip, tar.gz) | GitHub adds them to every release. They do not contain the app. |
 
@@ -35,7 +35,7 @@ Il faut un Mac avec une puce Apple (M1 ou plus récent) et macOS 14 ou plus réc
 
 ### Installer
 
-1. Télécharge **[Banzen.dmg](https://github.com/enguerran39/banzen/releases/latest/download/Banzen.dmg)** et ouvre-le.
+1. Télécharge **[Banzen-Installer.dmg](https://github.com/enguerran39/banzen/releases/latest/download/Banzen-Installer.dmg)** et ouvre-le.
 2. Glisse Banzen dans le dossier Applications.
 3. Ouvre Banzen depuis Applications. La première fois, macOS affiche un avertissement, car l'app n'est pas notariée par Apple. Ferme-le sans mettre Banzen à la corbeille.
 4. Ouvre Réglages Système › Confidentialité et sécurité, descends, clique sur **Ouvrir quand même** et saisis le mot de passe de ton Mac. C'est à faire une seule fois.
@@ -46,6 +46,6 @@ Ensuite, Banzen se met à jour tout seul.
 
 | Fichier | À quoi il sert |
 | --- | --- |
-| **Banzen.dmg** | **L'app. C'est le seul dont tu as besoin.** |
+| **Banzen-Installer.dmg** | **L'app. C'est le seul dont tu as besoin.** |
 | Banzen.zip, banzen-maj.json | Banzen s'en sert pour se mettre à jour. Tu peux les ignorer. |
 | Source code (zip, tar.gz) | GitHub les ajoute à chaque version. Ils ne contiennent pas l'app. |
